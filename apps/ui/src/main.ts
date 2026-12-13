@@ -7,7 +7,6 @@ import "@oruga-ui/theme-bulma/style.css";
 
 const app = createApp(App);
 
-const oruga = createOruga();
 app.use(router);
 app.use(createOruga(bulmaConfig, OrugaComponentPlugins));
 

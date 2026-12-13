@@ -12,8 +12,8 @@ env:
   # TODO: Change variable to your image's name.
   IMAGE_NAME: siwb
 jobs:
-  build:
-    runs-on: ubuntu-24.04
+  api:
+    runs-on: ubuntu-26.04
     strategy:
       matrix:
         node-version: [24.x, 26.x]
@@ -24,25 +24,50 @@ jobs:
       uses: actions/setup-node@v7
       with:
         node-version: ${{ matrix.node-version }}
+        cache: yarn
     - name: Install
       run: yarn --frozen-lockfile
     - name: Lint
-      run: yarn lint
-    - name: Test & Build
-      run: |
-        yarn test
-        yarn build
+      run: yarn workspace simple-image-watermarking-web-api lint
+    - name: Test
+      run: yarn workspace simple-image-watermarking-web-api test
+    - name: Build
+      run: yarn workspace simple-image-watermarking-web-api build
     - uses: codecov/codecov-action@v7
       name: Upload to codecov
+      with:
+        directory: apps/api/coverage
+  ui:
+    runs-on: ubuntu-26.04
+    strategy:
+      matrix:
+        node-version: [24.x, 26.x]
+    steps:
+    - uses: actions/checkout@v7
+    - name: Use Node.js ${{ matrix.node-version }}
+      uses: actions/setup-node@v7
+      with:
+        node-version: ${{ matrix.node-version }}
+        cache: yarn
+    - name: Install
+      run: yarn --frozen-lockfile
+    - name: Lint
+      run: yarn workspace siwb-ui lint
+    - name: Build
+      run: yarn workspace siwb-ui build
+    - name: Unit tests
+      run: yarn workspace siwb-ui test:unit
+    - name: E2E tests
+      run: yarn workspace siwb-ui test:e2e
   test-infra:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     if: github.event_name == 'pull_request'
     steps:
       - uses: actions/checkout@v7
-      - name: Use Node.js 24.x
+      - name: Use Node.js 26.x
         uses: actions/setup-node@v7
         with:
-          node-version: 24.x
+          node-version: 26.x
       - name: Install Dependencies
         working-directory: ./infra
         run: npm i
@@ -50,7 +75,7 @@ jobs:
         working-directory: ./infra
         run: npm run build
   docker-build:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     if: github.event_name == 'pull_request'
     steps:
       - uses: actions/checkout@v7
@@ -63,8 +88,8 @@ jobs:
         run: docker build . --file Dockerfile --tag $IMAGE_NAME
   docker-push:
     # Ensure test job passes before pushing image.
-    needs: build
-    runs-on: ubuntu-24.04
+    needs: api
+    runs-on: ubuntu-26.04
     if: github.event_name == 'push'
     steps:
       - uses: actions/checkout@v7

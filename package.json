@@ -1,0 +1,22 @@
+{
+  "name": "simple-image-watermarking-web",
+  "private": true,
+  "workspaces": [
+    "apps/api",
+    "apps/ui"
+  ],
+  "scripts": {
+    "dev": "concurrently -n api,ui -c blue,green \"yarn dev:api\" \"yarn dev:ui\"",
+    "dev:api": "yarn workspace simple-image-watermarking-web-api dev",
+    "dev:ui": "yarn workspace siwb-ui serve",
+    "build": "yarn workspaces run build",
+    "build:api": "yarn workspace simple-image-watermarking-web-api build",
+    "build:ui": "yarn workspace siwb-ui build",
+    "lint": "yarn workspaces run lint",
+    "test": "yarn workspace simple-image-watermarking-web-api test && yarn workspace siwb-ui test:unit"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  },
+  "packageManager": "yarn@1.22.19"
+}
