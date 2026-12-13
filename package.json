@@ -1,61 +1,22 @@
 {
   "name": "simple-image-watermarking-web",
-  "version": "2.1.0",
-  "description": "Image Watermarking",
-  "main": "dist/index.js",
-  "repository": "https://github.com/bervProject/simple-image-watermarking-web.git",
-  "author": "Bervianto Leo Pratama <bervianto.leo@gmail.com>",
-  "maintainers": [
-    {
-      "email": "bervianto.leo@gmail.com",
-      "name": "Bervianto Leo Pratama",
-      "url": "https://berviantoleo.my.id"
-    }
+  "private": true,
+  "workspaces": [
+    "apps/api",
+    "apps/ui"
   ],
-  "license": "MIT",
   "scripts": {
-    "start": "cross-env NODE_ENV=production node dist/",
-    "start-linux": "NODE_ENV=production node dist/",
-    "build": "shx rm -rf dist/ && tsc",
-    "lint": "eslint \"src/**/*.{js,ts}\" \"test/**/*.{js,ts}\"",
-    "fix-lint": "eslint \"src/**/*.{js,ts}\" \"test/**/*.{js,ts}\" --quiet --fix",
-    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
-    "test": "cross-env NODE_ENV=test node --experimental-vm-modules node_modules/jest/bin/jest.js --testTimeout=60000 --coverage --forceExit --detectOpenHandles --verbose"
-  },
-  "dependencies": {
-    "cors": "^2.8.6",
-    "express": "^5.3.0",
-    "helmet": "^8.3.0",
-    "jimp": "^1.6.1",
-    "morgan": "^1.12.1",
-    "multer": "^2.5.0",
-    "rate-limiter-flexible": "^11.2.3",
-    "response-time": "^2.3.4"
+    "dev": "concurrently -n api,ui -c blue,green \"yarn dev:api\" \"yarn dev:ui\"",
+    "dev:api": "yarn workspace simple-image-watermarking-web-api dev",
+    "dev:ui": "yarn workspace siwb-ui serve",
+    "build": "yarn workspaces run build",
+    "build:api": "yarn workspace simple-image-watermarking-web-api build",
+    "build:ui": "yarn workspace siwb-ui build",
+    "lint": "yarn workspaces run lint",
+    "test": "yarn workspace simple-image-watermarking-web-api test && yarn workspace siwb-ui test:unit"
   },
   "devDependencies": {
-    "@eslint/eslintrc": "^3.3.6",
-    "@eslint/js": "^10.0.1",
-    "@types/cors": "^2.8.19",
-    "@types/express": "^5.0.6",
-    "@types/jest": "^30.0.0",
-    "@types/morgan": "^1.9.10",
-    "@types/multer": "^2.2.0",
-    "@types/node": "^26.1.1",
-    "@types/response-time": "^2.3.9",
-    "@types/supertest": "^7.2.1",
-    "@typescript-eslint/eslint-plugin": "^8.64.0",
-    "@typescript-eslint/parser": "^8.64.0",
-    "cross-env": "^10.1.0",
-    "eslint": "^10.7.0",
-    "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-prettier": "^5.5.6",
-    "jest": "^30.4.2",
-    "prettier": "^3.9.5",
-    "shx": "^0.4.0",
-    "supertest": "^7.2.2",
-    "ts-jest": "^29.4.11",
-    "ts-node-dev": "^2.0.0",
-    "typescript": "^6.0.3"
+    "concurrently": "^9.2.0"
   },
   "packageManager": "yarn@1.22.19"
 }

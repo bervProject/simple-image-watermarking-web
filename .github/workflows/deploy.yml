@@ -6,7 +6,7 @@ on:
     branches: [ main ]
 jobs:
   build-image:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     permissions:
       id-token: write   # This is required for requesting the JWT
       contents: read
@@ -44,7 +44,7 @@ jobs:
           labels: ${{ steps.meta.outputs.labels }} 
   deploy:
     # Ensure test job passes before pushing image.
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     needs: build-image
     environment: production
     permissions:
@@ -52,10 +52,10 @@ jobs:
       contents: read
     steps:
       - uses: actions/checkout@v7
-      - name: Use Node.js 24.x
+      - name: Use Node.js 26.x
         uses: actions/setup-node@v7
         with:
-          node-version: '24.x'
+          node-version: '26.x'
       - name: Configure AWS credentials
         uses: aws-actions/configure-aws-credentials@v6 # More information on this action can be found below in the 'AWS Credentials' section
         with:

@@ -2,3 +2,13 @@
 heroku.yml
 jest.config.js
 sample/
+.git
+infra
+**/node_modules
+**/dist
+**/coverage
+**/uploads
+# The UI is not built in the image. Only its manifest is needed so Yarn can
+# resolve the workspace (the Dockerfile COPYs apps/ui/package.json).
+apps/ui/*
+!apps/ui/package.json

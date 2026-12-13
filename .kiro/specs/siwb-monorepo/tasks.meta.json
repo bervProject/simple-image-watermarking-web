@@ -1,0 +1,346 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Prepare the migration branch": [
+      {
+        "executionId": "6afb2474-76bc-4a23-919e-b3faa13ec507",
+        "chatSessionId": "sess_55c6ddad-74e2-4075-ae50-63afb0b97925",
+        "timestamp": 1797148308164
+      },
+      {
+        "executionId": "6afb2474-76bc-4a23-919e-b3faa13ec507",
+        "chatSessionId": "sess_55c6ddad-74e2-4075-ae50-63afb0b97925",
+        "timestamp": 1797148388039
+      }
+    ],
+    "1.1 Create branch `chore/monorepo` from `main` and confirm the working tree is clean": [
+      {
+        "executionId": "8babf37c-b814-44b3-9574-a20116b85500",
+        "chatSessionId": "sess_de6c8971-365c-40f5-aefa-77dec30a18b4",
+        "timestamp": 1797148425436
+      },
+      {
+        "executionId": "8babf37c-b814-44b3-9574-a20116b85500",
+        "chatSessionId": "sess_de6c8971-365c-40f5-aefa-77dec30a18b4",
+        "timestamp": 1797148469470
+      }
+    ],
+    "1.2 Record a baseline of the current API checks": [
+      {
+        "executionId": "e07387af-4cd1-4ade-8dbf-45bc2413ae57",
+        "chatSessionId": "sess_6e32c580-524d-47f7-8b41-dbc7700a8fce",
+        "timestamp": 1797148493813
+      },
+      {
+        "executionId": "e07387af-4cd1-4ade-8dbf-45bc2413ae57",
+        "chatSessionId": "sess_6e32c580-524d-47f7-8b41-dbc7700a8fce",
+        "timestamp": 1797148555105
+      }
+    ],
+    "2. Move the API into `apps/api`": [
+      {
+        "executionId": "e32521c8-07d2-400a-81d6-52c141483e21",
+        "chatSessionId": "sess_cd1748d9-1c6a-4d78-a701-da73bb5ea1b6",
+        "timestamp": 1797148574938
+      },
+      {
+        "executionId": "e32521c8-07d2-400a-81d6-52c141483e21",
+        "chatSessionId": "sess_cd1748d9-1c6a-4d78-a701-da73bb5ea1b6",
+        "timestamp": 1797148661104
+      }
+    ],
+    "2.1 Move API files with `git mv` in a single commit": [
+      {
+        "executionId": "915e7fcc-312b-4498-892f-7e9926954ca5",
+        "chatSessionId": "sess_172105de-6a56-40b4-9b14-c41d67dec981",
+        "timestamp": 1797148688567
+      },
+      {
+        "executionId": "915e7fcc-312b-4498-892f-7e9926954ca5",
+        "chatSessionId": "sess_172105de-6a56-40b4-9b14-c41d67dec981",
+        "timestamp": 1797148728006
+      }
+    ],
+    "2.2 Update API config for the new location": [
+      {
+        "executionId": "2f8f54be-59bc-4a10-9df8-6487508a17b5",
+        "chatSessionId": "sess_355610c0-e82d-4374-8b37-66b484af01f4",
+        "timestamp": 1797148741100
+      },
+      {
+        "executionId": "2f8f54be-59bc-4a10-9df8-6487508a17b5",
+        "chatSessionId": "sess_355610c0-e82d-4374-8b37-66b484af01f4",
+        "timestamp": 1797148756130
+      }
+    ],
+    "3.1 Write the root `package.json`": [
+      {
+        "executionId": "9bb05258-5b0e-484f-a5db-ec94a613d4e0",
+        "chatSessionId": "sess_2fc2b50c-bc5c-490e-90ab-a2df2f843dfd",
+        "timestamp": 1797148772414
+      },
+      {
+        "executionId": "9bb05258-5b0e-484f-a5db-ec94a613d4e0",
+        "chatSessionId": "sess_2fc2b50c-bc5c-490e-90ab-a2df2f843dfd",
+        "timestamp": 1797148798054
+      }
+    ],
+    "3.2 Check the root Yarn setup": [
+      {
+        "executionId": "c1af9195-91ed-4fb8-8ba1-04a782460507",
+        "chatSessionId": "sess_9e203142-9a5b-4907-887b-af44539d786f",
+        "timestamp": 1797148823358
+      },
+      {
+        "executionId": "c1af9195-91ed-4fb8-8ba1-04a782460507",
+        "chatSessionId": "sess_9e203142-9a5b-4907-887b-af44539d786f",
+        "timestamp": 1797148867225
+      }
+    ],
+    "3. Create the workspace root": [
+      {
+        "executionId": "c1af9195-91ed-4fb8-8ba1-04a782460507",
+        "chatSessionId": "sess_9e203142-9a5b-4907-887b-af44539d786f",
+        "timestamp": 1797148867293
+      }
+    ],
+    "4.1 Run `git subtree add --prefix=apps/ui ../siwb-ui main` without `--squash`": [
+      {
+        "executionId": "db57ab97-1f5e-401a-b813-5fc7c4327893",
+        "chatSessionId": "sess_5bbc5ef0-79ee-42e4-81e4-c8f5e7ca8357",
+        "timestamp": 1797148903671
+      },
+      {
+        "executionId": "db57ab97-1f5e-401a-b813-5fc7c4327893",
+        "chatSessionId": "sess_5bbc5ef0-79ee-42e4-81e4-c8f5e7ca8357",
+        "timestamp": 1797148947295
+      }
+    ],
+    "4.2 Verify history was preserved": [
+      {
+        "executionId": "86c84255-3bdd-45e3-a774-b649fad251fe",
+        "chatSessionId": "sess_94ab5d08-51aa-464e-b476-70523534aa1c",
+        "timestamp": 1797148960466
+      },
+      {
+        "executionId": "86c84255-3bdd-45e3-a774-b649fad251fe",
+        "chatSessionId": "sess_94ab5d08-51aa-464e-b476-70523534aa1c",
+        "timestamp": 1797148994358
+      }
+    ],
+    "4.3 Clean up `apps/ui`": [
+      {
+        "executionId": "95c35235-92d6-4fc9-83c8-5bd0191bdff1",
+        "chatSessionId": "sess_f05bf0a2-dbb0-4af5-b8ca-be04d8837b06",
+        "timestamp": 1797149011135
+      },
+      {
+        "executionId": "95c35235-92d6-4fc9-83c8-5bd0191bdff1",
+        "chatSessionId": "sess_f05bf0a2-dbb0-4af5-b8ca-be04d8837b06",
+        "timestamp": 1797149048331
+      }
+    ],
+    "4. Import the UI with history": [
+      {
+        "executionId": "95c35235-92d6-4fc9-83c8-5bd0191bdff1",
+        "chatSessionId": "sess_f05bf0a2-dbb0-4af5-b8ca-be04d8837b06",
+        "timestamp": 1797149048435
+      }
+    ],
+    "5.1 Merge UI `.gitignore` and `.gitattributes` rules into the root files": [
+      {
+        "executionId": "e1be3b47-9fe1-42e4-9107-c1e48a1b84dd",
+        "chatSessionId": "sess_7d29ab28-7a70-4066-9e04-3d06005ea6a9",
+        "timestamp": 1797149070942
+      },
+      {
+        "executionId": "e1be3b47-9fe1-42e4-9107-c1e48a1b84dd",
+        "chatSessionId": "sess_7d29ab28-7a70-4066-9e04-3d06005ea6a9",
+        "timestamp": 1797149116239
+      }
+    ],
+    "5.2 Decide on `.gitpod.yml`": [
+      {
+        "executionId": "b621f97e-4320-44eb-aa81-989b249b06c7",
+        "chatSessionId": "sess_a4eb40a5-f997-4811-99c6-7b003a6405c6",
+        "timestamp": 1797149144573
+      },
+      {
+        "executionId": "b621f97e-4320-44eb-aa81-989b249b06c7",
+        "chatSessionId": "sess_a4eb40a5-f997-4811-99c6-7b003a6405c6",
+        "timestamp": 1797149172938
+      }
+    ],
+    "5. Merge ignore and repository config files": [
+      {
+        "executionId": "b621f97e-4320-44eb-aa81-989b249b06c7",
+        "chatSessionId": "sess_a4eb40a5-f997-4811-99c6-7b003a6405c6",
+        "timestamp": 1797149173072
+      }
+    ],
+    "6.1 Regenerate `yarn.lock` with `yarn install` at the root": [
+      {
+        "executionId": "3e39f010-313a-4690-af40-0ccfe12586b0",
+        "chatSessionId": "sess_b18c8c79-a66b-4ded-8ce7-4c2e15d924bb",
+        "timestamp": 1797149184816
+      },
+      {
+        "executionId": "3e39f010-313a-4690-af40-0ccfe12586b0",
+        "chatSessionId": "sess_b18c8c79-a66b-4ded-8ce7-4c2e15d924bb",
+        "timestamp": 1797149355429
+      }
+    ],
+    "6.2 Verify the API workspace": [
+      {
+        "executionId": "44ddb43b-8fbc-4c36-a136-013940d83569",
+        "chatSessionId": "sess_a799a8e6-6da3-4552-bb63-3fd1036c57af",
+        "timestamp": 1797149368999
+      },
+      {
+        "executionId": "44ddb43b-8fbc-4c36-a136-013940d83569",
+        "chatSessionId": "sess_a799a8e6-6da3-4552-bb63-3fd1036c57af",
+        "timestamp": 1797149519160
+      }
+    ],
+    "6.3 Verify the UI workspace": [
+      {
+        "executionId": "bafaa4ea-01e8-40da-9785-4cf610d9db0b",
+        "chatSessionId": "sess_4ff9d960-edd2-4472-bc86-ee7553b6c8cf",
+        "timestamp": 1797149536049
+      },
+      {
+        "executionId": "bafaa4ea-01e8-40da-9785-4cf610d9db0b",
+        "chatSessionId": "sess_4ff9d960-edd2-4472-bc86-ee7553b6c8cf",
+        "timestamp": 1797149779274
+      }
+    ],
+    "6.4 Verify the root scripts": [
+      {
+        "executionId": "bc0adfb0-2405-42ef-a8d3-673656b2c126",
+        "chatSessionId": "sess_fff9de53-e865-4383-ac2a-62913c94004a",
+        "timestamp": 1797149809184
+      },
+      {
+        "executionId": "bc0adfb0-2405-42ef-a8d3-673656b2c126",
+        "chatSessionId": "sess_fff9de53-e865-4383-ac2a-62913c94004a",
+        "timestamp": 1797149960069
+      }
+    ],
+    "6. Install and verify the workspaces": [
+      {
+        "executionId": "bc0adfb0-2405-42ef-a8d3-673656b2c126",
+        "chatSessionId": "sess_fff9de53-e865-4383-ac2a-62913c94004a",
+        "timestamp": 1797149960197
+      }
+    ],
+    "7.1 Rewrite the `Dockerfile` for the workspace layout": [
+      {
+        "executionId": "0dde3be1-501d-4b73-9b51-48a85cba65bd",
+        "chatSessionId": "sess_bfb94621-4310-41b0-88f3-0808a7772f0e",
+        "timestamp": 1797149991692
+      },
+      {
+        "executionId": "0dde3be1-501d-4b73-9b51-48a85cba65bd",
+        "chatSessionId": "sess_bfb94621-4310-41b0-88f3-0808a7772f0e",
+        "timestamp": 1797150107468
+      }
+    ],
+    "7.2 Update `.dockerignore`": [
+      {
+        "executionId": "5a827f8e-9267-4f23-8195-9240661517a5",
+        "chatSessionId": "sess_4b771231-f041-4562-a2aa-439364fdbb07",
+        "timestamp": 1797150138908
+      },
+      {
+        "executionId": "5a827f8e-9267-4f23-8195-9240661517a5",
+        "chatSessionId": "sess_4b771231-f041-4562-a2aa-439364fdbb07",
+        "timestamp": 1797150157824
+      }
+    ],
+    "7.3 Build and run the image": [
+      {
+        "executionId": "40073b9a-2bee-4b06-bf3b-d5a0d351aae4",
+        "chatSessionId": "sess_6eaff1b7-f20b-4cb2-b6e0-ce01c250bef4",
+        "timestamp": 1797150189833
+      },
+      {
+        "executionId": "40073b9a-2bee-4b06-bf3b-d5a0d351aae4",
+        "chatSessionId": "sess_6eaff1b7-f20b-4cb2-b6e0-ce01c250bef4",
+        "timestamp": 1797151754671
+      }
+    ],
+    "7. Update the Docker build": [
+      {
+        "executionId": "40073b9a-2bee-4b06-bf3b-d5a0d351aae4",
+        "chatSessionId": "sess_6eaff1b7-f20b-4cb2-b6e0-ce01c250bef4",
+        "timestamp": 1797151754875
+      }
+    ],
+    "8. Update workflows and automation": [
+      {
+        "executionId": "9102aa89-bc52-4316-a9c9-8863ca2cb1fa",
+        "chatSessionId": "sess_0c3ebdde-b2db-4574-bdeb-4484e0b89aa0",
+        "timestamp": 1797151773545
+      },
+      {
+        "executionId": "9102aa89-bc52-4316-a9c9-8863ca2cb1fa",
+        "chatSessionId": "sess_0c3ebdde-b2db-4574-bdeb-4484e0b89aa0",
+        "timestamp": 1797151856542
+      }
+    ],
+    "8.1 Update `.github/workflows/node.js.yml`": [
+      {
+        "executionId": "9102aa89-bc52-4316-a9c9-8863ca2cb1fa",
+        "chatSessionId": "sess_0c3ebdde-b2db-4574-bdeb-4484e0b89aa0",
+        "timestamp": 1797151866411
+      }
+    ],
+    "8.3 Update the CodeQL workflow": [
+      {
+        "executionId": "9102aa89-bc52-4316-a9c9-8863ca2cb1fa",
+        "chatSessionId": "sess_0c3ebdde-b2db-4574-bdeb-4484e0b89aa0",
+        "timestamp": 1797151867168
+      }
+    ],
+    "8.4 Update `.github/dependabot.yml`": [
+      {
+        "executionId": "9102aa89-bc52-4316-a9c9-8863ca2cb1fa",
+        "chatSessionId": "sess_0c3ebdde-b2db-4574-bdeb-4484e0b89aa0",
+        "timestamp": 1797151867843
+      }
+    ],
+    "8.5 Update `.mergify.yml`": [
+      {
+        "executionId": "9102aa89-bc52-4316-a9c9-8863ca2cb1fa",
+        "chatSessionId": "sess_0c3ebdde-b2db-4574-bdeb-4484e0b89aa0",
+        "timestamp": 1797151868063
+      }
+    ],
+    "8.2 Check `.github/workflows/deploy.yml`": [
+      {
+        "executionId": "9102aa89-bc52-4316-a9c9-8863ca2cb1fa",
+        "chatSessionId": "sess_0c3ebdde-b2db-4574-bdeb-4484e0b89aa0",
+        "timestamp": 1797151868750
+      }
+    ],
+    "9. Update documentation": [
+      {
+        "executionId": "9f854011-c521-48f7-833f-229419bff610",
+        "chatSessionId": "sess_8a54b3ff-b61b-4869-b563-b393ee910237",
+        "timestamp": 1797151906847
+      }
+    ],
+    "10.1 Run the full verification matrix from `design.md`": [
+      {
+        "executionId": "d6fbcba1-cb15-4dee-83ec-383657dad1d7",
+        "chatSessionId": "sess_6657750f-9fbe-4eb5-bbab-407622179c8b",
+        "timestamp": 1797152013869
+      },
+      {
+        "executionId": "1dd9fe35-ce09-4f54-9d49-9d6520663ed7",
+        "chatSessionId": "sess_6657750f-9fbe-4eb5-bbab-407622179c8b",
+        "timestamp": 1797153538878
+      }
+    ]
+  }
+}

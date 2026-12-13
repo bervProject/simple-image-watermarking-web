@@ -77,10 +77,10 @@ describe('SiwbEcsStack', () => {
     template.resourceCountIs('AWS::ECS::ExpressGatewayService', 1);
   });
 
-  test('Property 4b: ExpressGatewayService Port bernilai 8888', () => {
+  test('Property 4b: ExpressGatewayService ContainerPort bernilai 8888', () => {
     template.hasResourceProperties('AWS::ECS::ExpressGatewayService', {
       PrimaryContainer: Match.objectLike({
-        Port: 8888,
+        ContainerPort: 8888,
       }),
     });
   });
@@ -110,17 +110,17 @@ describe('SiwbEcsStack', () => {
     });
   });
 
-  test('Property 6: Output menggunakan Fn::GetAtt ke ServiceUrl pada ExpressGatewayService', () => {
+  test('Property 6: Output menggunakan Fn::GetAtt ke Endpoint pada ExpressGatewayService', () => {
     const outputs = template.findOutputs('*');
     const outputValues = Object.values(outputs);
-    const hasServiceUrlOutput = outputValues.some((output) => {
+    const hasEndpointOutput = outputValues.some((output) => {
       const value = (output as { Value: unknown }).Value;
       if (typeof value === 'object' && value !== null && 'Fn::GetAtt' in value) {
         const getAtt = (value as { 'Fn::GetAtt': string[] })['Fn::GetAtt'];
-        return Array.isArray(getAtt) && getAtt[1] === 'ServiceUrl';
+        return Array.isArray(getAtt) && getAtt[1] === 'Endpoint';
       }
       return false;
     });
-    expect(hasServiceUrlOutput).toBe(true);
+    expect(hasEndpointOutput).toBe(true);
   });
 });
