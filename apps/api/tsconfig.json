@@ -14,7 +14,6 @@
     "forceConsistentCasingInFileNames": true
   },
   "exclude": [
-    "test",
-    "infra"
+    "test"
   ]
 }
