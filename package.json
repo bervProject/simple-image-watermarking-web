@@ -16,7 +16,7 @@
     "test": "yarn workspace simple-image-watermarking-web-api test && yarn workspace siwb-ui test:unit"
   },
   "devDependencies": {
-    "concurrently": "^9.2.0"
+    "concurrently": "^10.1.0"
   },
   "packageManager": "yarn@1.22.19"
 }
