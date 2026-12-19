@@ -12,7 +12,7 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@oruga-ui/oruga-next": "0.14.6",
+    "@oruga-ui/oruga-next": "0.14.7",
     "@oruga-ui/theme-bulma": "^0.10.2",
     "axios": "^1.21.1",
     "vue": "^3.5.44",

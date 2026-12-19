@@ -1479,10 +1479,10 @@
   resolved "https://registry.yarnpkg.com/@one-ini/wasm/-/wasm-0.2.1.tgz#5e85cbb433460b23aaa18ac024cd1a556e9e5df9"
   integrity sha512-TUqERXGNTifZ9y2g3wPxQrw3HpHv/02DsW3D90T9x0hhonrL1ZqpSmNrU2XkoIq0fP1N6gZfVQzy2Fw1ZvGBNg==
 
-"@oruga-ui/oruga-next@0.14.6":
-  version "0.14.6"
-  resolved "https://registry.yarnpkg.com/@oruga-ui/oruga-next/-/oruga-next-0.14.6.tgz#cc1ce0c2ec216ed4e001a4079d7fb8f67db4293c"
-  integrity sha512-HS4dBIA15TFNdixPUHAOiKvyuoHeryZRPzmbDKhIH6iVspn1RnOg/rP0oJzW+Dsv3QGbriR9LJE0++zCTbfZDg==
+"@oruga-ui/oruga-next@0.14.7":
+  version "0.14.7"
+  resolved "https://registry.yarnpkg.com/@oruga-ui/oruga-next/-/oruga-next-0.14.7.tgz#cda525bb3fa36ea81480c160515e81f099af148b"
+  integrity sha512-CfRvpTuBIbbzsaWBF6qkTm2Sugt/X5MnvODjNWhxZFuKlhmxSXf0H+09RjBhe4tAn9egU5265BdzgHt3m6E0Lg==
   dependencies:
     vue-component-type-helpers "^3.3.13"
 
