@@ -6450,10 +6450,10 @@ range-parser@^1.2.1:
   resolved "https://registry.yarnpkg.com/range-parser/-/range-parser-1.2.1.tgz#3cf37023d199e1c24d1a55b84800c2f3e6468031"
   integrity sha512-Hrgsx+orqoygnmhFbKaHE6c296J+HTAQXoxEF6gNupROmmGJRoyzfG3ccAveqCBrwr/2yxQ5BVd/GTl5agOwSg==
 
-rate-limiter-flexible@^11.8.0:
-  version "11.8.0"
-  resolved "https://registry.yarnpkg.com/rate-limiter-flexible/-/rate-limiter-flexible-11.8.0.tgz#82c1e94e71abf2f4dcf90520d5401212419013f9"
-  integrity sha512-QCPNS1I5ZauF0Aaupbk2N+3z1wekRX2E2azB5lW89cBd7H5I64ylTwBvJMudeyHeBG86xoQZJ5L3c5mRWbRarw==
+rate-limiter-flexible@^11.9.0:
+  version "11.9.0"
+  resolved "https://registry.yarnpkg.com/rate-limiter-flexible/-/rate-limiter-flexible-11.9.0.tgz#8163a2c9a13839021c490a40066c1c4c3a86d175"
+  integrity sha512-7kxOrFLNGe/swVFTuXin247zvEJiTdod19sgKOYEMeFhuj1/MdCQ1fB+uUWbBnc4PvxxeBpMSqAngmVGq+AV+A==
 
 raw-body@^3.0.2:
   version "3.0.2"
