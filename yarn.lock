@@ -1535,10 +1535,10 @@
   dependencies:
     vue-component-type-helpers "^3.4.4"
 
-"@oruga-ui/theme-bulma@^0.10.2":
-  version "0.10.2"
-  resolved "https://registry.yarnpkg.com/@oruga-ui/theme-bulma/-/theme-bulma-0.10.2.tgz#d89e99982d48280a700a2ccf2e5478317ceaefd1"
-  integrity sha512-NDhrkJ30G/4O9ohz/0dM5zwxsD4BrKZmadHKRKXj98GLVF/fsLAc+5dYOcLtNq4JCMKME+LilsohTPifyqCPVA==
+"@oruga-ui/theme-bulma@^0.10.3":
+  version "0.10.3"
+  resolved "https://registry.yarnpkg.com/@oruga-ui/theme-bulma/-/theme-bulma-0.10.3.tgz#d5ecf57346940c1cd95e1d8c0ddec4d24fd06395"
+  integrity sha512-QmzMv4hGdNRqTeWCJRovIzDIxKTM3J1iszMTAjrpMXDpeQZmUsvWk3EGDFLVGGyiuHl1cOpyh98E2jvH7jD4eA==
   dependencies:
     bulma "1.0.4"
 
