@@ -33,7 +33,7 @@
     "jimp": "^2.4.0",
     "morgan": "^1.12.1",
     "multer": "^2.5.0",
-    "rate-limiter-flexible": "^11.9.0",
+    "rate-limiter-flexible": "^11.10.0",
     "response-time": "^2.3.4"
   },
   "devDependencies": {
